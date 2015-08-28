@@ -25,3 +25,16 @@ const char *foo(void arg1, void arg2, void *arg3, ...) {
   return "Hello, world!";
 }
 ```
+
+## Bash
+
+```bash
+# Foo function!
+function foo {
+  # some code
+  if [[ 1 -eq 1 ]]; then
+    # do something
+  fi
+  return "Hello, world!"
+}
+```
