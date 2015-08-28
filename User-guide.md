@@ -9,21 +9,27 @@ This sotware provides three parts:
 ## V4LCapture and libv4lcapture
 Execute in a terminal (`$` means normal user and `#` means root user):
 
-    $ ./configure [-d] [-p PREFIX]
-    $ make
-    # make install
+```console
+$ ./configure [-d] [-p PREFIX]
+$ make
+# make install
+```
 
 ## `add_route`
 To install (`$` means normal user and `#` means root user):
 
-    $ ./configure [-d] [-p PREFIX]
-    # make route
+```console
+$ ./configure [-d] [-p PREFIX]
+# make route
+```
 
 # Uninstallation and cleaning
 Execute in a terminal (`$` means normal user and `#` means root user):
 
-    # make uninstall
-    # make clean
+```console
+# make uninstall
+# make clean
+```
 
 # Quick and dirty cheatsheet
 0. Open the application via the menu shortcut.
