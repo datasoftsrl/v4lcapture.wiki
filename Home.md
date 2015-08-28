@@ -6,6 +6,6 @@ V4LCapture is a video capture and streaming software, built on top of [**Video4L
 
 Well, technically speaking V4LCapture isn't a complete software: it is the *frontend* to **libv4lcapture**, a wrapper of the V4L2 specification mixed with ``ffmpeg`` integration.
 
-So, V4LCapture - the frontend - is written in **PyQt5** (Python *3* only) and lib4lcapture - the backend - is written in pure **ANSI C**.
+So, V4LCapture - the frontend - is written in [**PyQt5**](https://www.riverbankcomputing.com/software/pyqt/download5) (Python *3* only) and lib4lcapture - the backend - is written in pure **ANSI C**.
 
 Although mixed together in one project front- and backend are treated separately.
